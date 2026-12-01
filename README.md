@@ -68,4 +68,4 @@ The release assets on `kcat/dsoal` aren't stable. They've already shifted once: 
 
 Credits to the authors of the software referenced:
 * **[kcat (Chris Robinson)](https://github.com/kcat)** - For the tireless work on **OpenAL Soft** and **DSOAL**. Without these projects, 3D audio in legacy PC games would be effectively dead on modern systems.
-* **SADIE** - For the [SADIE KU100 HRTF dataset](https://www.york.ac.uk/c2pe/resources/sadie-database/ku100-hrtf-database/), widely considered one of the best general-purpose profiles for headphone spatialization.
+* **SADIE** - For the [SADIE KU100 HRTF dataset](https://www.york.ac.uk/sadie-project/database.html), widely considered one of the best general-purpose profiles for headphone spatialization.
